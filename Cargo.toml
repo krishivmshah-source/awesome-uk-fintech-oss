@@ -1,0 +1,8 @@
+[package]
+name = "uk-fintech-lob-bench"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency fixed-point (basis-point ticks) Price-Time Priority Limit Order Book (LOB) matching engine micro-benchmark."
+license = "MIT"
+
+[dependencies]
