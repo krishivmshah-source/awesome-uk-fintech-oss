@@ -1,0 +1,166 @@
+# Source of truth for Awesome UK Tech, FinTech & Low-Latency Quantitative Open Source.
+
+[meta]
+title = "Awesome UK FinTech, Open Banking & Low-Latency Quant Open Source"
+maintainer = "krishivmshah-source"
+region_focus = "United Kingdom (London / Edinburgh / Cambridge)"
+
+[[projects]]
+name = "LMAX Disruptor"
+url = "https://github.com/LMAX-Exchange/disruptor"
+category = "London-Born Lock-Free & Ultra-Low-Latency Messaging"
+status = "MATURE"
+license = "Apache-2.0"
+language = "Java"
+tags = ["London-HQ", "Lock-Free", "Mechanical-Sympathy"]
+summary = "Pioneering lock-free inter-thread ring buffer engineered at LMAX Exchange (London) processing 25M+ msgs/sec with cache-line padding."
+
+[[projects]]
+name = "Aeron"
+url = "https://github.com/aeron-io/aeron"
+category = "London-Born Lock-Free & Ultra-Low-Latency Messaging"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "C++/Java"
+tags = ["London-Lineage", "UDP-Unicast/Multicast", "IPC-Shared-Memory"]
+summary = "Deterministic sub-microsecond IPC and reliable UDP transport + Raft cluster engine founded by Real Logic veterans in London."
+
+[[projects]]
+name = "Simple Binary Encoding (SBE)"
+url = "https://github.com/aeron-io/simple-binary-encoding"
+category = "London-Born Lock-Free & Ultra-Low-Latency Messaging"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Rust/C++/Java"
+tags = ["FIX-Binary", "Zero-Copy", "Zero-Alloc"]
+summary = "OSI Layer-6 FIX financial message codec generating zero-allocation flyweight structs in Rust, C++, and Java."
+
+[[projects]]
+name = "rtrb"
+url = "https://github.com/mgeier/rtrb"
+category = "London-Born Lock-Free & Ultra-Low-Latency Messaging"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust"
+tags = ["Wait-Free-SPSC", "Zero-Alloc", "Cache-Aligned"]
+summary = "Wait-free single-producer single-consumer ring buffer in pure safe Rust ideal for market-data feed handlers."
+
+[[projects]]
+name = "ArcticDB (Man Group)"
+url = "https://github.com/man-group/ArcticDB"
+category = "UK Hedge Fund, Quant Research & Time-Series Engines"
+status = "ACTIVE"
+license = "BSL-1.1/Open"
+language = "C++/Python"
+tags = ["London-HQ", "Tick-Storage", "Bitemporal"]
+summary = "High-throughput serverless DataFrame and tick time-series database engineered by Man Group in London."
+
+[[projects]]
+name = "NautilusTrader"
+url = "https://github.com/nautechsystems/nautilus_trader"
+category = "UK Hedge Fund, Quant Research & Time-Series Engines"
+status = "ACTIVE"
+license = "LGPL-3.0"
+language = "Rust/Python"
+tags = ["Event-Driven-LOB", "Rust-Core", "FIX/WebSocket"]
+summary = "Rust-core event-driven algorithmic trading and L2/L3 order-book backtesting engine with nanosecond clock resolution."
+
+[[projects]]
+name = "Barter-rs"
+url = "https://github.com/barter-rs/barter-rs"
+category = "UK Hedge Fund, Quant Research & Time-Series Engines"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust"
+tags = ["UK-OSS", "Async-Tokio", "Execution-Engine"]
+summary = "Modular Rust algorithmic trading, live market-data streaming, and portfolio risk execution ecosystem."
+
+[[projects]]
+name = "HftBacktest"
+url = "https://github.com/nkaz001/hftbacktest"
+category = "UK Hedge Fund, Quant Research & Time-Series Engines"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust/Python"
+tags = ["L2/L3-Queue-Position", "Market-Making", "Latency-Modeling"]
+summary = "Full L2/L3 limit order book queue-position and feed/order latency market-making simulator written in Rust."
+
+[[projects]]
+name = "QuantLib"
+url = "https://github.com/lballabio/QuantLib"
+category = "UK Hedge Fund, Quant Research & Time-Series Engines"
+status = "MATURE"
+license = "BSD-3-Clause"
+language = "C++"
+tags = ["SONIA-OIS", "Yield-Curves", "Derivatives"]
+summary = "Industry-standard quantitative derivatives pricing library with full UK SONIA OIS discounting and gilts conventions."
+
+[[projects]]
+name = "UK Open Banking Read/Write API Specs"
+url = "https://github.com/OpenBankingUK/read-write-api-specs"
+category = "UK Open Banking (OBIE), FCA PSD2 & Payment Rails"
+status = "ACTIVE"
+license = "MIT"
+language = "OpenAPI"
+tags = ["FCA-Mandated", "UK-OBIE", "VRP/Sweeping"]
+summary = "Official Open Banking Limited (UK) OpenAPI specifications for Account Information (AISP), Payment Initiation (PISP), and Variable Recurring Payments (VRP)."
+
+[[projects]]
+name = "TrueLayer Request Signing"
+url = "https://github.com/TrueLayer/truelayer-signing"
+category = "UK Open Banking (OBIE), FCA PSD2 & Payment Rails"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust/TypeScript"
+tags = ["London-HQ", "JWS-ES512", "Non-Repudiation"]
+summary = "London-headquartered TrueLayer's RFC 7515 detached JWS (`ES512`) payload signing libraries in Rust for UK/EU payment initiation."
+
+[[projects]]
+name = "Formance Ledger"
+url = "https://github.com/formancehq/ledger"
+category = "Double-Entry Core Banking & Deterministic Ledgers"
+status = "ACTIVE"
+license = "MIT"
+language = "Go"
+tags = ["Double-Entry", "Numscript-DSL", "Immutable-Audit"]
+summary = "Programmable double-entry accounting ledger with a dedicated DSL (`Numscript`) for multi-party settlement and escrow flows."
+
+[[projects]]
+name = "TigerBeetle"
+url = "https://github.com/tigerbeetle/tigerbeetle"
+category = "Double-Entry Core Banking & Deterministic Ledgers"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Zig"
+tags = ["1M-TPS", "io_uring", "Viewstamped-Replication"]
+summary = "Deterministic financial accounting database delivering 1M+ double-entry transfers/sec with strict serializability and io_uring storage."
+
+[[projects]]
+name = "rust_decimal"
+url = "https://github.com/paupino/rust-decimal"
+category = "Double-Entry Core Banking & Deterministic Ledgers"
+status = "MATURE"
+license = "MIT"
+language = "Rust"
+tags = ["96-Bit-Mantissa", "Bankers-Rounding", "Zero-FP-Drift"]
+summary = "128-bit fixed-precision decimal arithmetic eliminating IEEE-754 binary floating-point rounding bugs in GBP/pence settlement."
+
+[[projects]]
+name = "QuestDB"
+url = "https://github.com/questdb/questdb"
+category = "London-Engineered Financial Data Infrastructure"
+status = "ACTIVE"
+license = "Apache-2.0"
+language = "Java/C++/Rust"
+tags = ["London-Founded", "ASOF-JOIN", "SIMD-Columnar"]
+summary = "London-founded time-series SQL engine featuring SIMD-vectorized aggregations and sub-millisecond `ASOF JOIN` for FX/equity ticks."
+
+[[projects]]
+name = "Polars"
+url = "https://github.com/pola-rs/polars"
+category = "London-Engineered Financial Data Infrastructure"
+status = "ACTIVE"
+license = "MIT"
+language = "Rust/Python"
+tags = ["Apache-Arrow", "Out-of-Core", "Lazy-Optimizer"]
+summary = "Multithreaded Apache Arrow query engine widely adopted across London systematic funds to replace single-core pandas pipelines."

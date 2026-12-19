@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="212" viewBox="0 0 640 212">
+  <rect width="640" height="212" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1"/>
+  <text x="20" y="30" fill="#e6edf3" font-family="monospace" font-size="13" font-weight="bold">awesome-uk-fintech-oss (16 repositories)</text>
+  <text x="20" y="64" fill="#cbd5e1" font-family="monospace" font-size="12">London-Born Lock-Free & Ultra-Low-Latency...</text>
+  <rect x="360" y="53" width="184" height="13" rx="2" fill="#10b981"/>
+  <text x="554" y="64" fill="#f8fafc" font-family="monospace" font-size="12">4</text>
+  <text x="20" y="90" fill="#cbd5e1" font-family="monospace" font-size="12">UK Hedge Fund, Quant Research & Time-Seri...</text>
+  <rect x="360" y="79" width="230" height="13" rx="2" fill="#38bdf8"/>
+  <text x="600" y="90" fill="#f8fafc" font-family="monospace" font-size="12">5</text>
+  <text x="20" y="116" fill="#cbd5e1" font-family="monospace" font-size="12">UK Open Banking (OBIE), FCA PSD2 & Paymen...</text>
+  <rect x="360" y="105" width="92" height="13" rx="2" fill="#f59e0b"/>
+  <text x="462" y="116" fill="#f8fafc" font-family="monospace" font-size="12">2</text>
+  <text x="20" y="142" fill="#cbd5e1" font-family="monospace" font-size="12">Double-Entry Core Banking & Deterministic...</text>
+  <rect x="360" y="131" width="138" height="13" rx="2" fill="#a78bfa"/>
+  <text x="508" y="142" fill="#f8fafc" font-family="monospace" font-size="12">3</text>
+  <text x="20" y="168" fill="#cbd5e1" font-family="monospace" font-size="12">London-Engineered Financial Data Infrastr...</text>
+  <rect x="360" y="157" width="92" height="13" rx="2" fill="#f43f5e"/>
+  <text x="462" y="168" fill="#f8fafc" font-family="monospace" font-size="12">2</text>
+</svg>

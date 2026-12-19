@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "0 8 * * 1"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run Fixed-Point Limit Order Book Tests & 200k-Order Benchmark
+        run: cargo test --release && cargo run --release
+      - name: Audit UK FinTech TOML Registry
+        run: python3 tools/rigor_compiler.py --check
